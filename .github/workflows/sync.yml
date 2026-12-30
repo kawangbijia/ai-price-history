@@ -1,0 +1,25 @@
+# 每天从 kawangbijia.com 同步一次，有变化就提交；也可以在 Actions 页面手动运行。
+name: 每日同步
+on:
+  schedule:
+    - cron: '5 2 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/build.mjs
+      - name: 提交
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -m "每日同步 $(TZ=Asia/Shanghai date +%F)"
+          git push
