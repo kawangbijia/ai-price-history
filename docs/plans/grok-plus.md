@@ -1,15 +1,15 @@
 ---
 permalink: /grok-plus/
-title: "Grok Plus 历史价格：每周最低价和中位价（2026-12-30）"
-description: "Grok Plus 卡网今天最低 ¥46.80，店铺中位价 ¥61.95，340 家有货。附最近 9 周的最低价和中位价走势。"
+title: "Grok Plus 历史价格：每周最低价和中位价（2026-12-31）"
+description: "Grok Plus 卡网今天最低 ¥38.80，店铺中位价 ¥61.95，342 家有货。附最近 9 周的最低价和中位价走势。"
 ---
 # Grok Plus 卡网历史价格
 
-Grok Plus 今天卡网有货最低 ¥46.80。近 30 天里，每天的有货最低价多在 ¥46.80 上下（取中间值），最低到过 ¥38（12月2日），最高 ¥50（11月30日）。今天和这个常见价差不多，不算特别便宜，也不算贵。
+Grok Plus 今天卡网有货最低 ¥38.80。近 30 天里，每天的有货最低价多在 ¥46.80 上下（取中间值），最低到过 ¥38（12月2日），最高 ¥50（12月1日）。今天比这个常见价低 17%，处在近一个月的低位。不过多数店铺的要价没怎么变，中位价仍在 ¥61.95 左右，变的是最便宜的那几家。
 
 | 周 | 当周最低 | 常见最低价 | 店铺中位价 | 有货店铺 |
 | --- | ---: | ---: | ---: | ---: |
-| 12月28日～12月29日 | ¥46.80 | ¥46.80 | ¥62 | 322 家 |
+| 12月28日～12月30日 | ¥46.80 | ¥46.80 | ¥62 | 340 家 |
 | 12月21日～12月27日 | ¥40 | ¥46.80 | ¥62 | 313 家 |
 | 12月14日～12月20日 | ¥40 | ¥46.50 | ¥62.40 | 300 家 |
 | 12月7日～12月13日 | ¥41.50 | ¥46.50 | ¥62.99 | 276 家 |
@@ -25,6 +25,6 @@ Grok Plus 今天卡网有货最低 ¥46.80。近 30 天里，每天的有货最�
 
 ## 其他套餐
 
-[Gemini Ultra 20x](https://kawangbijia.github.io/ai-price-history/gemini-ultra-20x/) · [ChatGPT Team](https://kawangbijia.github.io/ai-price-history/gpt-team/) · [Cursor](https://kawangbijia.github.io/ai-price-history/cursor/) · [Gemini Ultra 5x](https://kawangbijia.github.io/ai-price-history/gemini-ultra-5x/) · [Claude Max 5x](https://kawangbijia.github.io/ai-price-history/claude-max-5x/) · [Gemini Plus](https://kawangbijia.github.io/ai-price-history/gemini-plus/) · [ChatGPT Plus](https://kawangbijia.github.io/ai-price-history/gpt-plus/) · [ChatGPT Pro 100](https://kawangbijia.github.io/ai-price-history/gpt-pro-100/) · [ChatGPT Pro 200](https://kawangbijia.github.io/ai-price-history/gpt-pro-200/) · [ChatGPT Pro 500](https://kawangbijia.github.io/ai-price-history/gpt-pro-500/) · [ChatGPT Go](https://kawangbijia.github.io/ai-price-history/gpt-go/) · [Grok Premium](https://kawangbijia.github.io/ai-price-history/grok-premium/) · [Grok Ultra](https://kawangbijia.github.io/ai-price-history/grok-ultra/) · [Grok Super](https://kawangbijia.github.io/ai-price-history/grok-super/) · [Claude Max 20x](https://kawangbijia.github.io/ai-price-history/claude-max-20x/) · [ChatGPT Team 5x](https://kawangbijia.github.io/ai-price-history/gpt-team-5x/) · [Copilot](https://kawangbijia.github.io/ai-price-history/copilot/) · [Gemini Pro](https://kawangbijia.github.io/ai-price-history/gemini-pro/)
+[ChatGPT Team 5x](https://kawangbijia.github.io/ai-price-history/gpt-team-5x/) · [ChatGPT Team](https://kawangbijia.github.io/ai-price-history/gpt-team/) · [Gemini Pro](https://kawangbijia.github.io/ai-price-history/gemini-pro/) · [Gemini Ultra 5x](https://kawangbijia.github.io/ai-price-history/gemini-ultra-5x/) · [ChatGPT Pro 100](https://kawangbijia.github.io/ai-price-history/gpt-pro-100/) · [ChatGPT Pro 200](https://kawangbijia.github.io/ai-price-history/gpt-pro-200/) · [ChatGPT Pro 500](https://kawangbijia.github.io/ai-price-history/gpt-pro-500/) · [ChatGPT Go](https://kawangbijia.github.io/ai-price-history/gpt-go/) · [Gemini Ultra 20x](https://kawangbijia.github.io/ai-price-history/gemini-ultra-20x/) · [Claude Max 5x](https://kawangbijia.github.io/ai-price-history/claude-max-5x/) · [Grok Ultra](https://kawangbijia.github.io/ai-price-history/grok-ultra/) · [Grok Super](https://kawangbijia.github.io/ai-price-history/grok-super/) · [Claude Max 20x](https://kawangbijia.github.io/ai-price-history/claude-max-20x/) · [Gemini Plus](https://kawangbijia.github.io/ai-price-history/gemini-plus/) · [Cursor](https://kawangbijia.github.io/ai-price-history/cursor/) · [Copilot](https://kawangbijia.github.io/ai-price-history/copilot/) · [ChatGPT Plus](https://kawangbijia.github.io/ai-price-history/gpt-plus/) · [Grok Premium](https://kawangbijia.github.io/ai-price-history/grok-premium/)
 
 [← 全部套餐今日涨跌](https://kawangbijia.github.io/ai-price-history/)
