@@ -56,3 +56,23 @@ date,id,name,lowest_cny,median_cny,shops_in_stock
 2027-01-01,cursor,Cursor,23.7,92,121
 2027-01-01,copilot,Copilot,72,108,76
 2027-01-01,gpt-team,GPT Team,6.9,40,380
+2027-01-02,gpt-team,GPT Team,5.5,35,411
+2027-01-02,gpt-pro-200,GPT Pro 200,460,1090,1025
+2027-01-02,gpt-pro-100,GPT Pro 100,425,654,1036
+2027-01-02,gpt-pro-500,GPT Pro 500,1020,3142,526
+2027-01-02,gpt-go,GPT Go,26,35,480
+2027-01-02,gemini-ultra-5x,Gemini Ultra 5x,180,671,452
+2027-01-02,claude-max-5x,Claude Max 5x,479,865,323
+2027-01-02,grok-premium,Grok Premium,134,226,295
+2027-01-02,grok-ultra,Grok Ultra,558,1350,292
+2027-01-02,grok-super,Grok Super,402,721,280
+2027-01-02,claude-max-20x,Claude Max 20x,1400,1800,278
+2027-01-02,gpt-team-5x,GPT Team 5x,10.6,25,151
+2027-01-02,cursor,Cursor,23.7,84.4,125
+2027-01-02,copilot,Copilot,72,110,79
+2027-01-02,claude-team,Claude Team,1045,1298,21
+2027-01-02,gpt-plus,GPT Plus,21.35,104,1292
+2027-01-02,gemini-pro,Gemini Pro,32.94,126,355
+2027-01-02,grok-plus,Grok Plus,49,61.5,346
+2027-01-02,gemini-ultra-20x,Gemini Ultra 20x,338,1370,413
+2027-01-02,gemini-plus,Gemini Plus,21.99,40,135
